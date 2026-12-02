@@ -163,3 +163,8 @@
 - [Behringer shuts down its German development center after 37 Years](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
 - [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
 - [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
+## Morning Digest - 02-12-2026
+
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
+- [Can we stop with the vulnerability fear, uncertainty and doubt, please](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/)
+- [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic)
