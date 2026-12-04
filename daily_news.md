@@ -173,3 +173,8 @@
 - [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
 - [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 - [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+## Morning Digest - 04-12-2026
+
+- [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
+- [Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
