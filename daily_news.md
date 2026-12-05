@@ -183,3 +183,8 @@
 - [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
 - [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
 - [I pen plotted secp256k1 (Bitcoin's elliptic curve)](https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve)
+## Afternoon/Evening Digest - 05-12-2026
+
+- [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
+- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
