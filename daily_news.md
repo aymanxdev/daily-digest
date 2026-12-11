@@ -208,3 +208,8 @@
 - [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
 - [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/)
 - [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
+## Morning Digest - 11-12-2026
+
+- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+- [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
+- [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
