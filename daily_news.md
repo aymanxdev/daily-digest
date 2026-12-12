@@ -213,3 +213,8 @@
 - [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 - [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
 - [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
+## Morning Digest - 12-12-2026
+
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
+- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
