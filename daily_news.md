@@ -218,3 +218,8 @@
 - [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
 - [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
 - [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
+## Morning Digest - 13-12-2026
+
+- [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
+- [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
+- [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
