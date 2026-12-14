@@ -223,3 +223,8 @@
 - [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
 - [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
 - [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+## Morning Digest - 14-12-2026
+
+- [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
+- [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
+- [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
