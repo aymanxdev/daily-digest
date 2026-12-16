@@ -238,3 +238,8 @@
 - [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
 - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
 - [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+## Afternoon/Evening Digest - 16-12-2026
+
+- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+- [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
+- [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
