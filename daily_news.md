@@ -248,3 +248,8 @@
 - [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
 - [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
 - [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)
+## Afternoon/Evening Digest - 18-12-2026
+
+- [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
+- [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
+- [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
