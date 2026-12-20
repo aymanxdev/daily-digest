@@ -263,3 +263,8 @@
 - [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)
 - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
 - [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her)
+## Afternoon/Evening Digest - 20-12-2026
+
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
+- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
