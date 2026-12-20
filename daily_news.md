@@ -268,3 +268,8 @@
 - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
 - [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
 - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
+## Afternoon/Evening Digest - 20-12-2026
+
+- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
+- [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
+- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
