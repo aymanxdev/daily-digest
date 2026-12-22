@@ -278,3 +278,8 @@
 - [Pi Roam](https://pi.dev/roam)
 - [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
 - [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
+## Afternoon/Evening Digest - 22-12-2026
+
+- [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
+- [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764)
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
