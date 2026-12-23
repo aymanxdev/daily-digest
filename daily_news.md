@@ -283,3 +283,8 @@
 - [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)
 - [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764)
 - [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
+## Afternoon/Evening Digest - 23-12-2026
+
+- [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)
+- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
+- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
