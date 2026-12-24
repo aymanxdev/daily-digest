@@ -288,3 +288,8 @@
 - [Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)
 - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
 - [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
+## Afternoon/Evening Digest - 24-12-2026
+
+- [Judge Bans Meta Glasses Effective Immediately in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct)
+- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+- [The Hackintosh Is Back](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
