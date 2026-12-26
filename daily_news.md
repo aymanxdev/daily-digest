@@ -298,3 +298,8 @@
 - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
 - [The Grug Brained Developer](https://grugbrain.dev/)
 - [The Grug Brained AI-Developer: An LLM Appendix](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
+## Afternoon/Evening Digest - 26-12-2026
+
+- [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
+- [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
+- [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)
