@@ -303,3 +303,8 @@
 - [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
 - [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
 - [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)
+## Afternoon/Evening Digest - 27-12-2026
+
+- [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+- [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
+- [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
