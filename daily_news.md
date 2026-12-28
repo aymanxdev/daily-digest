@@ -308,3 +308,8 @@
 - [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
 - [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
 - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
+## Afternoon/Evening Digest - 28-12-2026
+
+- [Claymation with Three.js](https://github.com/fournarin/claymation)
+- [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)
+- [OpenSSH 10.7](https://www.openssh.org/releasenotes.html)
