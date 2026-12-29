@@ -313,3 +313,8 @@
 - [Claymation with Three.js](https://github.com/fournarin/claymation)
 - [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise)
 - [OpenSSH 10.7](https://www.openssh.org/releasenotes.html)
+## Afternoon/Evening Digest - 29-12-2026
+
+- [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+- [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
+- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
